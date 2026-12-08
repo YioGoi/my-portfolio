@@ -66,3 +66,18 @@ npm run start
 ```
 
 The host should run Node.js 20.9 or later, expose the port supplied to Next.js, terminate HTTPS at the platform or reverse proxy, and set the production process to restart on failure.
+
+## Mind Palace legal pages
+
+- `/mind-palace/privacy`: Privacy Policy
+- `/mind-palace/terms`: Terms of Use and Apple Standard EULA link
+
+All three routes render their full content as static HTML without login. The versioned
+`content/mind-palace/legal.json` snapshot comes from Mind Palace's
+`assets/legal/documents.json`; copy that source when updating the documents so web
+and offline app text stay aligned. Publisher and support contact come from the
+same snapshot. Run `npm run check` before publishing.
+
+Intended production URLs use `https://www.yigit-dogan.dev`. Adding these source
+files does not publish them: deploy the reviewed site and verify all three public URLs
+before entering them in App Store Connect.

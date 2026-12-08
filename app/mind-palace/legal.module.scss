@@ -1,0 +1,45 @@
+.document {
+  position: relative;
+  width: min(760px, calc(100% - 32px));
+  box-sizing: border-box;
+  margin: 32px auto 64px;
+  padding: clamp(20px, 5vw, 48px);
+  border: 1px solid var(--subtle-border);
+  border-radius: 24px;
+  background: var(--background);
+  overflow-wrap: anywhere;
+
+  h1 {
+    font-size: clamp(2rem, 6vw, 3rem);
+    line-height: 1.15;
+  }
+
+  p { color: var(--muted-text); }
+
+  a {
+    color: var(--fancy-blue-light);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+.brand {
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding-block: 16px;
+  border-block: 1px solid var(--subtle-border);
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  [aria-current="page"] { font-weight: 600; }
+}

@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 import { profile } from "@/content/profile";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const routes = ["", "/projects", "/experience", "/about", "/skills", "/blog", "/contact", "/education"];
+  const routes = ["", "/projects", "/experience", "/about", "/skills", "/blog", "/contact", "/education", "/mind-palace/privacy", "/mind-palace/terms", "/mind-palace/support"];
 
   return routes.map((route) => ({
     url: `${profile.portfolio}${route}`,

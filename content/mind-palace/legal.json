@@ -1,0 +1,80 @@
+{
+  "updated": "8 December 2026",
+  "privacy": {
+    "title": "Privacy Policy",
+    "sections": [
+      {
+        "title": "Publisher and privacy contact",
+        "body": "Mind Palace is published and operated by Yiğit Doğan. For questions about this policy or requests concerning your personal data, email ydogan.dev@gmail.com."
+      },
+      {
+        "title": "Your notes and device",
+        "body": "Mind Palace stores notes, contexts, attached images, reminder dates and completion history on your device. Your operating system may include app data in device backups according to your backup settings."
+      },
+      {
+        "title": "When you use AI features",
+        "body": "AI Capture, voice transcription, photo interpretation and library reviews send the submitted text, recording or image, together with the note and context information needed for that request, through our Cloudflare service to OpenAI. When you finish a voice capture, the app keeps a local copy of the recording while transcription or saving is pending and retries processing automatically. The capture-owned audio copy is removed after its transcript, note and outgoing processing request are saved; the original transcribed text remains available with the capture result until the linked note is deleted. Deleting the note also removes its linked local Capture text and local Inbox history. Background organization can process saved notes when the relevant AI feature is enabled. Manual note creation does not require AI classification. Microphone, camera and photo access are controlled by your device permissions."
+      },
+      {
+        "title": "Service records",
+        "body": "Our service uses an installation identifier to associate AI requests, usage limits, subscription access and Inbox suggestions with this installation. Capture requests, note/context snapshots, job status and suggestions can be stored on our servers so processing and review can continue after you leave the app. Technical logs and usage records support reliability, troubleshooting and usage limits."
+      },
+      {
+        "title": "Reminders and Live Activities",
+        "body": "When remote reminder continuity is enabled, reminder content, dates, occurrence identifiers, device push tokens and delivery/action status are processed by our Cloudflare service and Apple Push Notification service. Note titles may be visible in notifications and Live Activities. You can control notification previews and Live Activities in iOS settings."
+      },
+      {
+        "title": "Purchases",
+        "body": "Apple processes App Store payments. RevenueCat and our service process purchase identifiers, subscription entitlement and renewal status to provide Premium access and restore purchases. Mind Palace does not receive your full payment-card details."
+      },
+      {
+        "title": "Storage and your choices",
+        "body": "You can edit or delete local notes and revoke device permissions. Deleting a local note or uninstalling the app does not by itself delete all server-side capture, usage or subscription records. We retain service records for processing, support, security and applicable legal obligations. To request access to or deletion of server-side data, email ydogan.dev@gmail.com and include the support code in Settings → Subscription. Do not send note content unless it is needed for your request."
+      },
+      {
+        "title": "Providers and international processing",
+        "body": "Cloudflare, OpenAI, RevenueCat and Apple process data to provide the features described above. Processing may take place outside your country under the providers’ applicable data-protection arrangements. Their privacy policies explain their own processing."
+      },
+      {
+        "title": "Privacy requests and updates",
+        "body": "Depending on your location, you may have rights to access, correct, delete or receive your personal data and to object to or restrict certain processing. Email ydogan.dev@gmail.com to make a request or raise a privacy concern. You may also contact your local data-protection authority. We will update this notice when our data practices change."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of Use",
+    "sections": [
+      {
+        "title": "Using Mind Palace",
+        "body": "Mind Palace is published by Yiğit Doğan. Mind Palace is a tool for capturing notes and managing reminders. You keep ownership of your content and are responsible for the information you enter and the permissions you grant. Use the app lawfully and do not submit content you are not entitled to share."
+      },
+      {
+        "title": "App licence",
+        "body": "The Apple Standard Licensed Application End User License Agreement applies to the iOS app unless the publisher provides a custom agreement in the App Store listing. You can read the complete Apple Standard EULA using the link below."
+      },
+      {
+        "title": "Premium subscriptions",
+        "body": "The purchase screen and Apple’s confirmation sheet show the available plan, billing period and localized price. Payment is charged to your Apple Account when you confirm. Subscriptions renew automatically unless cancelled at least 24 hours before the current period ends. Manage or cancel renewal in your Apple Account subscription settings. Use Restore purchases to recover eligible access. Apple handles refund requests according to its policies and applicable law."
+      },
+      {
+        "title": "AI Boost credits",
+        "body": "AI Boost is an optional one-time purchase of additional AI usage. The purchase screen and Apple confirmation show the pack and localized price. Unused purchased credits do not expire at the end of a month or when Premium ends. An active Premium subscription is required to use Premium AI features; Boost does not itself provide Premium access. Refunds or reversed purchases may adjust the related credit balance. For missing credits or access problems, contact support with the support code in Settings → Subscription."
+      },
+      {
+        "title": "AI and reminders",
+        "body": "AI suggestions can be inaccurate. Review proposed dates, context changes and actions before relying on them. Reminder delivery depends on device permissions, network availability and operating-system behavior. Do not rely on Mind Palace as your only reminder for a safety-critical or emergency task."
+      },
+      {
+        "title": "Service and support",
+        "body": "Online features require connectivity and may have usage limits shown in the app. The Privacy Policy describes how feature data is processed. For support, subscription access or privacy requests, email ydogan.dev@gmail.com. These terms do not limit rights that cannot be excluded under applicable consumer law."
+      }
+    ]
+  },
+  "publisher": {
+    "name": "Yiğit Doğan",
+    "supportEmail": "ydogan.dev@gmail.com",
+    "privacyUrl": "https://www.yigit-dogan.dev/mind-palace/privacy",
+    "termsUrl": "https://www.yigit-dogan.dev/mind-palace/terms",
+    "supportUrl": "https://www.yigit-dogan.dev/mind-palace/support"
+  }
+}
